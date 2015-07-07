@@ -8,3 +8,5 @@ xcuserdata
 
 Carthage/Build
 Carthage/Checkouts
+config.bat
+node_modules
